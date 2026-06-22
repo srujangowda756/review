@@ -1,0 +1,16 @@
+{
+    "student": [
+        {
+            "name": "a",
+            "marks": 90
+        },
+        {
+            "name": "g",
+            "marks": 85
+        },
+        {
+            "name": "h",
+            "marks": 99
+        }
+    ]
+}
